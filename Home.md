@@ -4,6 +4,13 @@ In more technical detail, an Arduino-compatible board made by Adafruit called a 
 
 A custom PCB design is available to make connecting the two boards easier. It also features mechanical strain relief for wire connections to the e-textile touch-sensitive electrodes.
 
+# Overview of Project Steps
+1. [Install](./installation) the Arduino IDE and supporting libraries.
+2. Use the Trill Processing Library sketch `craft-settings` to test that your board and sensor are working correctly.
+3. Sketch out some ideas for how you'd like to design your pillow and interactions. Choose from the selection of available gestures.
+4. Make a paper protoype with copper tape instead of fabric to test your code.
+5. Once you feel confident about your design, make it out of fabric.
+6. Sew up the edges of the pillowcase.
 
 # Installation
 Visit the [installation guide](./installation).
@@ -12,7 +19,16 @@ It is recommended that you use the Ardino IDE for this project. You will need to
 
 # Design Resources
 
-# Pillow Construction
+## Design Worksheet
+
+## Touch Gestures
+
+## Paper Prototype
+
+## Streaming Service Keystrokes
+A list of the key combinations for controlling major streaming services.
+
+# Sewing the Pillowcase
 
 # About
 
