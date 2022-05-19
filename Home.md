@@ -6,7 +6,7 @@ A custom PCB design is available to make connecting the two boards easier. It al
 
 # Overview of Project Steps
 1. [Install](./installation) the Arduino IDE and supporting libraries.
-2. Use the Trill Processing Library sketch `craft-settings` to test that your board and sensor are working correctly.
+2. [Use the Trill Processing Library](./Installation#testing-the-install-1) sketch `craft-settings` to test that your board and sensor are working correctly.
 3. Sketch out some ideas for how you'd like to design your pillow and interactions. Choose from the selection of available gestures.
 4. Make a paper protoype with copper tape instead of fabric to test your code.
 5. Once you feel confident about your design, make it out of fabric.
