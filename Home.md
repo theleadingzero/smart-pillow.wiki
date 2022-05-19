@@ -10,3 +10,7 @@ A custom PCB design is available to make connecting the two boards easier. It al
 # Design Resources
 
 # Pillow Construction
+
+# About
+
+These resources are part of a research project lead by Dr Becky Stewart in the Dyson School of Design Engineering at Imperial College London. It has received funding from the Participatory Research Fund from Societal Engagement at Imperial College London.
