@@ -6,7 +6,7 @@ A custom PCB design is available to make connecting the two boards easier. It al
 
 
 # Installation
-Visit the [installation guide](../installation).
+Visit the [installation guide](./installation).
 
 It is recommended that you use the Ardino IDE for this project. You will need to add board support to your IDE for the QT Py and install two libraries for the capacitive touch and keyboard emulation functionalities. 
 
