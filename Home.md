@@ -16,4 +16,4 @@ It is recommended that you use the Ardino IDE for this project. You will need to
 
 # About
 
-These resources are part of a research project lead by Dr Becky Stewart in the Dyson School of Design Engineering at Imperial College London. It has received funding from the Participatory Research Fund from Societal Engagement at Imperial College London.
+These resources are part of a research project lead by Dr Becky Stewart in the Dyson School of Design Engineering at Imperial College London. It has received funding from the Participatory Research Seed Fund from Societal Engagement at Imperial College London.
