@@ -19,3 +19,6 @@ Run the Processing sketch and you should see the black bars appear and react to 
 
 
 ## HID Project Library
+The final libary to install is the [HID Project](https://github.com/NicoHood/HID), which will make the QT Py look like a USB keyboard to a computer. Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
+
+
