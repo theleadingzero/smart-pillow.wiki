@@ -25,7 +25,7 @@ It is recommended that you use the Ardino IDE for this project. You will need to
 
 ## Paper Prototype
 
-## Streaming Service Keystrokes
+## [Streaming Service Keyboard Shortcuts](./Keyboard-Shortcuts)
 A list of the key combinations for controlling major streaming services.
 
 # Sewing the Pillowcase
