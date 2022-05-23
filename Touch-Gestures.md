@@ -2,7 +2,7 @@
 With and without timer
 
 # Tap
-Single and double
+A tap is when a sensor goes above a touch threshold for a minimum amount of time and is released. Supports single and double taps 
 
 # Swipe
 Can change order
