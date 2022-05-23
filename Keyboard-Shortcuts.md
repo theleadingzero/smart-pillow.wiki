@@ -1,5 +1,28 @@
 You can use your pillow to control any streaming service you would like as long as it can be controlled by a keyboard. Here is a list of services and key combinations for convenience, but it is not an exhaustive list. If a particular key combination does not seem to work, visit the documentation on the service provider's site in case there has been a change not listed here.
 
+# How to translate a keyboard shortcut into Arduino code
+
+For each key use the code function `Keyboard.press()` and then `Keyboard.ReleaseAll()` when all the keys have been listed.
+
+The full list of names for the keys can be found in the [Arduino documentation](https://www.arduino.cc/reference/en/language/functions/usb/keyboard/keyboardmodifiers/). For more advanced use of keyboard control, see the [Arduino HID Project documentation](https://github.com/NicoHood/HID/wiki/Keyboard-API#improved-keyboard).
+
+For example, to press only the space bar:
+
+    Keyboard.press(KEY_SPACE);
+    Keyboard.ReleaseAll();
+
+To press only m:
+
+    Keyboard.press('m');
+    Keyboard.ReleaseAll();
+
+Each key in a multiple key shortcut gets its own line of code. Here is an example of the CMD + Left Arrow on a Mac:
+
+    Keyboard.press(KEY_LEFT_GUI);
+    Keyboard.press(KEY_RIGHT_ARROW);
+    Keyboard.ReleaseAll();
+
+
 # Disney+
 _Note these are not from official documentation, but from this [third party site](https://www.androidauthority.com/disney-plus-keyboard-shortcuts-1067100/)_
 
