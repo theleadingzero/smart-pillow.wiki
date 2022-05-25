@@ -9,18 +9,18 @@ The full list of names for the keys can be found in the [Arduino documentation](
 For example, to press only the space bar:
 
     Keyboard.press(KEY_SPACE);
-    Keyboard.ReleaseAll();
+    Keyboard.releaseAll();
 
 To press only m:
 
     Keyboard.press('m');
-    Keyboard.ReleaseAll();
+    Keyboard.releaseAll();
 
 Each key in a multiple key shortcut gets its own line of code. Here is an example of the CMD + Left Arrow on a Mac:
 
     Keyboard.press(KEY_LEFT_GUI);
     Keyboard.press(KEY_RIGHT_ARROW);
-    Keyboard.ReleaseAll();
+    Keyboard.releaseAll();
 
 
 # Disney+
