@@ -44,8 +44,6 @@ Open the Arduino IDE (quit and reopen if you haven't done that since adding the 
 ![Screenshot of updated boards list](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/qt-py-board.png)
 
 
-
-
 # 3. Install the Arduino Libraries
 You are next going to download two zip files and put the contents of both of those folders in the same place. They will go in the **Arduino>Libraries** folder in your **Documents** (or wherever you've told Arduino to put your sketchbook).
 
@@ -78,6 +76,10 @@ Run the Processing sketch and you should see the black bars appear and react to 
 
 
 ## 3b. HID Project Library
-The final libary to install is the [HID Project](https://github.com/NicoHood/HID), which will make the QT Py look like a USB keyboard to a computer. Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
+You are going to follow broadly the same steps and install a second Arduino library.
+
+The final libary to install is the [HID Project](https://github.com/NicoHood/HID), which will make the QT Py look like a USB keyboard to a computer. 
+
+Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
 
 ## 3c. Testing the Install
