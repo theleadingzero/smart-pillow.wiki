@@ -1,10 +1,50 @@
-It is recommended that you use the Arduino IDE for this project.
+In summary, you need to install the Arduino IDE and then add the board support to recognise the Adafruit QT Py, and then two Arduino libraries - the first to talk to the Trill sensor and the second to make your Arduino look like a USB keyboard to your computer.
 
-# 1. Install QT Py Board Support
-You need to add the Adafruit board library to your Arduino IDE so that the sketches can be compiled and uploaded to the QT Py. Follow the [Adafruit instructions](https://learn.adafruit.com/adafruit-qt-py/arduino-ide-setup).
+# 1. Install the Arduino IDE
+It is recommended that you use the Arduino IDE for this project. Visit the [Arduino website](https://www.arduino.cc/en/software) and download and install the desktop application for your computer operating system. At the time this was written, the current version was 1.8.19.
 
-### Testing the Install
-Follow the [Adafruit instructions](https://learn.adafruit.com/adafruit-qt-py/using-with-arduino-ide) to check that you can successfully upload a blink sketch to your board. This has nothing to with the touch sensor part yet. That's next.
+# 2. Install QT Py Board Support
+You need to add the Adafruit board library to your Arduino IDE so that the sketches can be compiled and uploaded to the QT Py. 
+
+Visit the full [Adafruit instructions](https://learn.adafruit.com/adafruit-qt-py/arduino-ide-setup) if you have problems.
+
+## 2a. Add URL to Preferences
+Once the Arduino IDE is installed, open the application and go to the **Preferences** menu. On Windows or Linux you can find it under the **File menu** and under the **Arduino menu** on OS X.
+
+![screenshot by Adafruit of preferences menu](https://cdn-learn.adafruit.com/assets/assets/000/041/549/medium800/flora_prefs.png?1494204209)
+
+A window like the one below will appear.
+
+![Screenshot by Adafruit of Arduino Preferences dialog window](https://cdn-learn.adafruit.com/assets/assets/000/108/456/medium800/trinket_arduino-preferences.png?1643387643)
+
+You are going to add an URL to the Additional Boards Manager URLs field. If you have any URLs there already, just add this one to the list, separating each URL with a comma. This tells your Arduino IDE where to find the support tools to understand how to compile a sketch for the QT Py and other Adafruit boards.
+
+Add the following URL to the** Additional Boards Manager URLs** field:
+
+**https://<span></span>adafruit.github.io/arduino-board-index/package_adafruit_index.json**
+
+## 2b. Add SAMD Support via the Boards Manager
+
+Now you can open the **Boards Manager** by going to the **Tools->Board menu**.
+![Screenshot by Adafruit of boards management menu ](https://cdn-learn.adafruit.com/assets/assets/000/028/791/medium800/adafruit_products_boardmanager.png?1448652571)
+
+When the Board Manager opens, click on the drop down menu on the top left hand side of the window and select All.
+
+Search for **Arduino SAMD** in the Boards Manager and click install.
+
+Search for **Adafruit SAMD** in the Boards Manager and click install.
+
+![Screenshot by Adafruit of Boards Manager](https://cdn-learn.adafruit.com/assets/assets/000/028/792/medium800/adafruit_products_arduinosamd162.png?1448652786)
+
+Quit and reopen the Arduino IDE.
+
+## 2c. Testing the Install
+Open the Arduino IDE (quit and reopen if you haven't done that since adding the board support). Go to **Tools>Board**. You should be able to select the Adafruit QT Py M0 as your board.
+
+![Screenshot of updated boards list](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/qt-py-board.png)
+
+
+
 
 # 2. Install Arduino Libraries
 ## Trill Library
