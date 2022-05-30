@@ -46,19 +46,38 @@ Open the Arduino IDE (quit and reopen if you haven't done that since adding the 
 
 
 
-# 2. Install Arduino Libraries
-## Trill Library
-Follow the [Trill Arduino library installation guide](https://learn.bela.io/using-trill/trill-and-arduino/#installing-the-trill-library).
+# 3. Install the Arduino Libraries
+You are next going to download two zip files and put the contents of both of those folders in the same place. They will go in the **Arduino>Libraries** folder in your **Documents** (or wherever you've told Arduino to put your sketchbook).
 
-It is also recommended to [install the Processing visualisation library](https://learn.bela.io/using-trill/trill-and-arduino/#visualising-touches). It is a very useful tool for debugging.
+## 3a. Trill Library
+Visit the full documentation for the [Trill Arduino library installation](https://learn.bela.io/using-trill/trill-and-arduino/#installing-the-trill-library) if you have problems.
 
-### Testing the Install
-Once the QT Py board support, Trill Arduino Library, and Trill Processing Library are all installed, upload the `craft-settings` example Arduino sketch to your board. In Processing, open the `craft-settings` example Processing sketch. You may need to change the port number in line 7.
+Go to the [library's GitHub page](https://github.com/BelaPlatform/Trill-Arduino) and download the zip file of the code.
+
+Unzip the downloaded folder and move it to **Documents>Arduino>libraries**.
+
+## 3b. Testing
+Restart the Arduino IDE and you should see a new collection of examples in the **File>Examples>Trill** menu.
+
+Open the `craft-print` example and upload it to your board. Be sure to select the QT Py as the board and to select the port in the **Tools>Board** and **Tools>Port** menus.
+
+Once the sketch has finished uploading, open the serial monitor/plotter (the magnifying glass icon in the upper right of the Arduino IDE window). A series of 0000 should scroll by. Touch the electrodes on the Trill board and you should see the numbers change.
+
+![Screenshot of craft-print serial output](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/craft-print.png)
+
+NOTE: If you get an error trying to upload to the board, try double clicking the small button the QT Py. A green LED should stay on. This means the board is in a mode forcing it to listen for new sketches.
+
+### Optional Additional Testing 
+If you are familiar with Processing, you can install the Trill Processing Library as well for extra debugging assistance. If you are new to Processing, it is recommended to skip this step as it is not necessary and might just get in your way.
+
+Follow the [Processing visualisation library installation steps](https://learn.bela.io/using-trill/trill-and-arduino/#visualising-touches).
+
+Once the QT Py board support, Trill Arduino Library, and Trill Processing Library are all installed, upload the `craft-settings` example Arduino sketch to your board. In Processing, open the `craft-settings` example Processing sketch. You may need to change the port number in line 7 of the Processing sketch.
 
 Run the Processing sketch and you should see the black bars appear and react to your touch. The `diff` mode is recommended.
 
 
-## 3. HID Project Library
+## 3b. HID Project Library
 The final libary to install is the [HID Project](https://github.com/NicoHood/HID), which will make the QT Py look like a USB keyboard to a computer. Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
 
-
+## 3c. Testing the Install
