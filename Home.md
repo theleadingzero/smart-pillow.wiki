@@ -5,7 +5,7 @@ In more technical detail, an Arduino-compatible board made by Adafruit called a 
 A custom PCB design is available to make connecting the two boards easier. It also features mechanical strain relief for wire connections to the e-textile touch-sensitive electrodes.
 
 # Overview of Project Steps
-1. [Install](./installation) the Arduino IDE and supporting libraries. Then test the setup.
+1. [Install](./installation) the Arduino IDE and supporting libraries. Then [test the setup](./Installation#3c-testing-the-install).
 2. Sketch out some ideas for how you'd like to design your pillow and interactions. Choose which streaming service you want to control, select up to 4 (just a suggested maximum) playback controls, and choose which of the of the selection of available gestures you want to map to those controls. You may find the design worksheet to be helpful.
 3. Make a paper protoype with copper tape instead of fabric to test your code.
 4. Once you feel confident about your design, make it out of fabric. Iron on conductive fabric electrodes and attach snap sockets to create connection points to the sensor board.
