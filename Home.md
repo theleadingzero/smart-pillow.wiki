@@ -11,7 +11,7 @@ A custom PCB design is available to make connecting the two boards easier. It al
 4. Once you feel confident about your design, make it out of fabric. Iron on conductive fabric electrodes and attach snap sockets to create connection points to the sensor board.
 5. Sew up the edges of the pillowcase.
 
-# Installation
+# [Installation](./installation)
 Visit the [installation guide](./installation).
 
 It is recommended that you use the Ardino IDE for this project. You will need to add board support to your IDE for the QT Py and install two libraries for the capacitive touch and keyboard emulation functionalities. 
@@ -19,15 +19,19 @@ It is recommended that you use the Ardino IDE for this project. You will need to
 # Design Resources
 
 ## Design Worksheet
+Worksheet to guide you through the technical design decisions that need to be made.
 
 ## Touch Gestures
+A description of the supported touch gestures in the accompanying Arduino code.
 
 ## Paper Prototype
+Some tips on how to use copper tape to make a working prototype.
 
 ## [Streaming Service Keyboard Shortcuts](./Keyboard-Shortcuts)
 A list of the key combinations for controlling major streaming services.
 
-# Sewing the Pillowcase
+# Making the Pillowcase
+How to add conductive fabric electrodes to the inside of the pillowcase and how to sew up the sides once the touch interface is fully made.
 
 # About
 
