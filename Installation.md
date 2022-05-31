@@ -19,7 +19,7 @@ A window like the one below will appear.
 
 You are going to add an URL to the Additional Boards Manager URLs field. If you have any URLs there already, just add this one to the list, separating each URL with a comma. This tells your Arduino IDE where to find the support tools to understand how to compile a sketch for the QT Py and other Adafruit boards.
 
-Add the following URL to the** Additional Boards Manager URLs** field:
+Add the following URL to the **Additional Boards Manager URLs** field:
 
 **https://<span></span>adafruit.github.io/arduino-board-index/package_adafruit_index.json**
 
@@ -51,6 +51,8 @@ You are next going to download two zip files and put the contents of both of tho
 Visit the full documentation for the [Trill Arduino library installation](https://learn.bela.io/using-trill/trill-and-arduino/#installing-the-trill-library) if you have problems.
 
 Go to the [library's GitHub page](https://github.com/BelaPlatform/Trill-Arduino) and download the zip file of the code.
+
+![Screenshot of where to click to download the Trill library](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/trill-download.png)
 
 Unzip the downloaded folder and move it to **Documents>Arduino>libraries**.
 
