@@ -85,3 +85,8 @@ The final libary to install is the [HID Project](https://github.com/NicoHood/HID
 Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
 
 ## 3c. Testing the Install
+You are now ready to check that you can detect touches from the Trill Craft and then send a keypress to your laptop.
+
+Copy the ['print-test-example.ino'](https://github.com/theleadingzero/smart-pillow/blob/main/Arduino-code/print-test-example/print-test-example.ino) into a new Arduino sketch. Make sure you have selected the correct board and port in your Arduino IDE and then upload the sketch. Open the Serial Monitor and touch each of your electrodes. You should see the change in values appear on the Serial Monitor. Your board will now be sending key presses like it is a USB keyboard, that means you should be aware of where your cursor is. If you click in the top text field of the Serial Monitor, you can see the key presses from your board be entered there.
+
+![Screenshot of Serial Monitor when the print-test-example is running](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/final-test.png)
