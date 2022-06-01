@@ -82,7 +82,9 @@ You are going to follow broadly the same steps and install a second Arduino libr
 
 The final libary to install is the [HID Project](https://github.com/NicoHood/HID), which will make the QT Py look like a USB keyboard to a computer. 
 
-Follow the [installation steps](https://github.com/NicoHood/HID/wiki/Installation) from the project documentation.
+You will repeat the same process as you did for the other Arduino library. Go to the [HID Project](https://github.com/NicoHood/HID) and download the zip file of the code. Unzip it and move the contents to **Arduino>libraries**. Restart Arduino and then you are ready to test that everything works.
+
+![Screenshot of zip download of the HID Project](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/hid-download.png)
 
 ## 3c. Testing the Install
 You are now ready to check that you can detect touches from the Trill Craft and then send a keypress to your laptop.
