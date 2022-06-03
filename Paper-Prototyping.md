@@ -14,6 +14,6 @@ The glue on the backside of copper tapes tends to pass electricity, so you can u
 
 # 3. Test your code
 
-This step is very important. Make sure your idea of how your pillow will work actually does work! You can use the sketch as a starting point. More details instructions are on the Touch Gestures page.
+This step is very important. Make sure your idea of how your pillow will work actually does work! You can use the ['all-gestures-example.ino'](https://github.com/theleadingzero/smart-pillow/tree/main/Arduino-code/all-gestures-example) sketch as a starting point. More details instructions are on the [Touch Gestures](./Touch-Gestures) page.
 
 ![Photo of the paper prototype connected to a laptop and outputting data on the Arduino Serial Monitor](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/copper-tape3.jpg)
