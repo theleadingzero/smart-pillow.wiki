@@ -2,6 +2,28 @@ There are 4 different touch gestures readily available in the accompanying Ardui
 
 All of the Arduino functions require you to at least enter the sensor number of the connected electrode on the Trill Craft. You can find this printed in white on the large PCB that holds the Trill.
 
+# How to Use the Arduino Code
+It is recommended that you start with the [`all-gestures-example.ino` sketch](https://github.com/theleadingzero/smart-pillow/tree/main/Arduino-code/all-gestures-example). You can download the sketch or just copy and paste it into a new sketch in the Arduino IDE.
+
+Inside the 'loop()' function you will find the two sets of comments:
+
+    //-----------------------------------------------------------------------------
+    // vvvvvvv Only change code between here vvvvvvv
+    //-----------------------------------------------------------------------------
+
+and 
+
+    //-----------------------------------------------------------------------------
+    // ^^^^^^^ Only change code above here ^^^^^^^
+    //-----------------------------------------------------------------------------
+
+You shouldn't edit any of the code outside these comments (unless you are confident you know what you are doing with Arduino sketches).
+
+In between the comments you will find examples using each of the available touch gestures. You can change the pin numbers, copy and paste to repeat the same gesture on a second pin, or delete a guesture you don't want to use at all.
+
+NOTE: If you are fairly fluent in C/C++, the rest of the sketch isn't embarrassing written, but it needs a proper refactor. Happy to accept pull requests!
+
+
 # Touch
 
 `isBeingTouched(pin)`
