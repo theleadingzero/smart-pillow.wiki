@@ -4,6 +4,8 @@ In more technical detail, an Arduino-compatible board made by Adafruit called a 
 
 A custom PCB design is available to make connecting the two boards easier. It also features mechanical strain relief for wire connections to the e-textile touch-sensitive electrodes.
 
+This documentation assumes some experiencew with Arduino, or at least it doesn't provide any explanation of the basics. If you are completely new to Arduino, you may want to start with some of the excellent resources provided at [arduino.cc](https://www.arduino.cc/en/Guide).
+
 # Overview of Project Steps
 1. [Install](./installation) the Arduino IDE and supporting libraries. Then [test the setup](./Installation#3c-testing-the-install).
 2. Sketch out some ideas for how you'd like to design your pillow and interactions. [Choose which streaming service](./Keyboard-Shortcuts) you want to control, select up to 4 (just a suggested maximum) playback controls, and [choose which of the of the selection of available gestures](./Touch-Gestures) you want to map to those controls. You may find the design worksheet to be helpful to work through the options.
