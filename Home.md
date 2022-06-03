@@ -20,7 +20,7 @@ It is recommended that you use the Ardino IDE for this project. You will need to
 
 # Design Resources
 
-## Design Worksheet
+## [Design Worksheet](https://github.com/theleadingzero/smart-pillow/blob/main/design-worksheet/design-worksheet.pdf)
 Worksheet to guide you through the technical design decisions that need to be made.
 
 ## [Touch Gestures](./Touch-Gestures)
