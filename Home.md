@@ -26,8 +26,8 @@ Worksheet to guide you through the technical design decisions that need to be ma
 ## [Touch Gestures](./Touch-Gestures)
 A description of the supported touch gestures in the accompanying Arduino code.
 
-## Paper Prototype
-Some tips on how to use copper tape to make a working prototype.
+## [Paper Prototype](./Paper-Prototyping)
+How to use copper tape to make a working prototype. It's strongly recommended that you make sure your code and interface works as you would like before you start sewing.
 
 ## [Streaming Service Keyboard Shortcuts](./Keyboard-Shortcuts)
 A list of the key combinations for controlling major streaming services.
