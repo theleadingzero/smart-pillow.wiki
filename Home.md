@@ -4,7 +4,7 @@ In more technical detail, an Arduino-compatible board made by Adafruit called a 
 
 A custom PCB design is available to make connecting the two boards easier. It also features mechanical strain relief for wire connections to the e-textile touch-sensitive electrodes.
 
-This documentation assumes some experiencew with Arduino, or at least it doesn't provide any explanation of the basics. If you are completely new to Arduino, you may want to start with some of the excellent resources provided at [arduino.cc](https://www.arduino.cc/en/Guide).
+This documentation assumes some experience with Arduino, or at least it doesn't provide any explanation of the basics. If you are completely new to Arduino, you may want to start with some of the excellent resources provided at [arduino.cc](https://www.arduino.cc/en/Guide).
 
 # Overview of Project Steps
 1. [Install](./installation) the Arduino IDE and supporting libraries. Then [test the setup](./Installation#3c-testing-the-install).
