@@ -14,7 +14,7 @@ This documentation assumes some experience with Arduino, or at least it doesn't 
 5. Sew up the edges of the pillowcase.
 
 # [Installation](./installation)
-Visit the [installation guide](./installation).
+Visit the [installation guide](./installation) for how to install the necessary Arduino libraries.
 
 It is recommended that you use the Ardino IDE for this project. You will need to add board support to your IDE for the QT Py and install two libraries for the capacitive touch and keyboard emulation functionalities. 
 
