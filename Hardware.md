@@ -5,7 +5,7 @@ The hardware giving functionality to the pillow consists of:
 3. Printed Circuit Board (PCB) 
 4. Snap-wire connectors 
 
-The microcontroller and capacitive touch sensor are both commercially available and can be purchased online. The PCB has been designed for this project, but you can download the design files to have one fabricated for your own projects.
+The microcontroller and capacitive touch sensor are both commercially available and can be purchased online. The PCB has been designed for this project, but you can [download the design files](https://github.com/theleadingzero/smart-pillow/tree/main/pcb) to have one fabricated for your own projects or even use KiCAD to edit the board to better suit your needs.
 
 The snap-wires are how the PCB connects to the e-textile electrodes and they are built from basic parts.
 
