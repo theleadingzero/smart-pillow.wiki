@@ -32,9 +32,13 @@ How to use copper tape to make a working prototype. It's strongly recommended th
 ## [Streaming Service Keyboard Shortcuts](./Keyboard-Shortcuts)
 A list of the key combinations for controlling major streaming services.
 
-# Making the Pillowcase
+# [Making the Pillowcase](./Making-the-Pillowcase)
 How to add conductive fabric electrodes to the inside of the pillowcase and how to sew up the sides once the touch interface is fully made.
 
 # About
 
 These resources are part of a research project lead by Dr Becky Stewart in the Dyson School of Design Engineering at Imperial College London. It has received funding from the Participatory Research Seed Fund from Societal Engagement at Imperial College London.
+
+## Research Participant Information
+
+If you are taking part in an in-person workshop, please read through the **[Participant Information Sheet](https://github.com/theleadingzero/smart-pillow/blob/main/research-info/Participant-Information-Sheet.pdf)** and the **[Consent Form](https://github.com/theleadingzero/smart-pillow/blob/main/research-info/Consent-Form.pdf)**. You will be provided with a printed copy of the Consent Form and asked to sign in person.
