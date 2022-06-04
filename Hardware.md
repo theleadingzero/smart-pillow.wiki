@@ -17,6 +17,23 @@ Cut a 1.5 x 2cm rectangle of a thick fabric that doesn't fray like felt or neopr
 
 Cut a 1.5 x 2 cm rectangle of conductive fabric with iron-on adhesive already applied on one side.
 
-Sandwich the curled up ring of stripped wire in betwen the thick fabric and conductive fabric. Using a clothing iron, iron the conductive fabric onto the thick fabric gluing the wire in place.
+Sandwich the curled up ring of stripped wire in between the thick fabric and conductive fabric. Using a clothing iron, iron the conductive fabric onto the thick fabric glueing the wire in place.
 
-Strip about 0.5 cm 
+![Photo of fabric and wires before ironed together](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/snap-wire-parts.jpg)
+
+Press fit a snap centring the ring of wire in the middle of the snap.
+
+![Photo of plug side of the snap and the backing piece before being press fit together](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/snaps.jpg)
+
+
+![Photo of completed snap-wires](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/final-snap-wires.jpg)
+
+Strip about 0.5 cm from the exposed end of the wire. Weave the wire through the holes on the PCB for the selected pin. Keep the loops loose to make it easier to solder in place.
+
+![Photo of PCB with the wires pulled through loosely](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/pull-through-wires.jpg)
+
+Once the wire is soldered, gently pull the wires so that they lie flat against the PCB.
+
+![Photo of wires to be pulled tightly against the PCB](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/pull-through-wires.jpg)
+
+![Photo of fully constructed board with attached snap-wires](https://github.com/theleadingzero/smart-pillow/blob/main/wiki-images/final-board.jpg)
